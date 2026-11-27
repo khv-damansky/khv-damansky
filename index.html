@@ -87,6 +87,20 @@
       </div>
     </section>
 
+    <section id="reviews">
+      <h2>Поделитесь впечатлениями о странице</h2>
+
+      <form id="review-form" class="review-form">
+        <input type="text" id="review-name" placeholder="Ваше имя" maxlength="50" required />
+        <textarea id="review-text" rows="4" placeholder="Напишите ваш отзыв..." maxlength="1000" required></textarea>
+        <button type="submit" class="btn" id="submit-btn">Отправить отзыв</button>
+      </form>
+
+      <div id="reviews-list" class="reviews-list">
+        <p>Загрузка отзывов...</p>
+      </div>
+    </section>
+
     <footer>
       <p>
         Историко-просветительский сайт "Конфликт на острове Даманском", выполнен Каном Егором, обучающимся 8 класса "А",
@@ -94,5 +108,8 @@
         <a href="sources.html" class="footer-link" target="_blank">Список литературы и источники</a>
       </p>
     </footer>
+
+    <script src="https://eettebukreoteyggswix.supabase.co/rest/v1/"></script>
+    <script src="script.js"></script>
   </body>
 </html>
